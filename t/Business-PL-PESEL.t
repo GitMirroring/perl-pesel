@@ -18,7 +18,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 # THE SOFTWARE.
 
-use Test::More tests => 4;
+use Test::More tests => 5;
 use Business::PL::PESEL;
 
 my($pesel, $pesel2);
@@ -29,6 +29,6 @@ ok($pesel->is_valid, 'Check for validity of 49040501580');
 
 ok($pesel->is_female, 'Check whether 49040501580 is female');
 
-ok($pesel = Business::PL::PESEL->new(-pesel => '00000000000'), 'Object creation');
+ok($pesel2 = Business::PL::PESEL->new(-pesel => '00000000000'), 'Object creation');
 
-ok(!$pesel->is_valid, 'Check for validity of 00000000000');
+ok(!$pesel2->is_valid, 'Check for validity of 00000000000');
