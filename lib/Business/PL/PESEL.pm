@@ -186,6 +186,11 @@ ID.
 
 None known.
 
+=head1 GIT REPOSITORY
+
+    git://git.savannah.nongnu.org/perl-pesel.git
+    Mirror: git://github.com/xenu/business-pl-pesel.git
+
 =head1 AUTHOR
 
   Tomasz Konojacki <xenu@poczta.onet.pl>
@@ -198,5 +203,4 @@ This is free software; you can redistribute it and/or modify it under
 the terms of MIT license.
 
 =cut
-
 
