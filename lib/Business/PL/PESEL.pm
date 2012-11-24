@@ -191,7 +191,7 @@ None known.
 
 =head1 AUTHOR
 
-  Tomasz Konojacki <xenu@poczta.onet.pl>
+  Tomasz Konojacki <me@xenu.tk>
 
 =head1 COPYRIGHT AND LICENSE
 
